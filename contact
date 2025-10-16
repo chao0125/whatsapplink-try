@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>choosewhatsappperson</title>
+<style>
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f6f6f6;
+  text-align: center;
+  padding-top: 60px;
+}
+h2 {
+  color: #333;
+  margin-bottom: 30px;
+}
+a {
+  display: block;
+  margin: 15px auto;
+  padding: 15px 25px;
+  width: 220px;
+  border-radius: 10px;
+  background-color: #25D366;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: transform 0.15s ease;
+}
+a:hover {
+  transform: scale(1.05);
+  background-color: #1ebe5a;
+}
+</style>
+</head>
+<body>
+  <h2>請選擇要聯絡的對象：</h2>
+
+  <a href="https://wa.me/60172935549">聯絡號碼 1</a>
+  <a href="https://wa.me/60167359735">聯絡號碼 2</a>
+
+  <p style="margin-top:40px;color:#777;font-size:14px;">
+    WhatsApp 聯絡連結選擇頁
+  </p>
+</body>
+</html>
